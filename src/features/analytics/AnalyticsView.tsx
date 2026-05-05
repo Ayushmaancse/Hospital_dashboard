@@ -165,7 +165,7 @@ function RevenueTab() {
                                 <YAxis tick={{ fontSize: 12 }} stroke="#94a3b8" />
                                 <Tooltip
                                     contentStyle={{ borderRadius: "8px", border: "1px solid #e2e8f0", fontSize: "13px" }}
-                                    formatter={(v: number) => [`₹${v}L`]}
+                                    formatter={(v: any) => [`₹${v}L`]}
                                 />
                                 <Legend wrapperStyle={{ fontSize: "12px" }} />
                                 <Area type="monotone" dataKey="revenue" stroke="#6366f1" fill="url(#revGrad)" strokeWidth={2} name="Revenue" />
@@ -184,7 +184,7 @@ function RevenueTab() {
                                 <CartesianGrid strokeDasharray="3 3" stroke="#e2e8f0" />
                                 <XAxis type="number" tick={{ fontSize: 11 }} stroke="#94a3b8" />
                                 <YAxis dataKey="dept" type="category" tick={{ fontSize: 11 }} stroke="#94a3b8" width={60} />
-                                <Tooltip contentStyle={{ borderRadius: "8px", border: "1px solid #e2e8f0", fontSize: "13px" }} formatter={(v: number) => [`₹${v}L`]} />
+                                <Tooltip contentStyle={{ borderRadius: "8px", border: "1px solid #e2e8f0", fontSize: "13px" }} formatter={(v: any) => [`₹${v}L`]} />
                                 <Bar dataKey="revenue" fill="#6366f1" radius={[0, 6, 6, 0]} barSize={18} />
                             </BarChart>
                         </ResponsiveContainer>
@@ -254,7 +254,7 @@ function RevenueTab() {
                                         <Cell key={entry.name} fill={entry.color} />
                                     ))}
                                 </Pie>
-                                <Tooltip contentStyle={{ borderRadius: "8px", border: "1px solid #e2e8f0", fontSize: "13px" }} formatter={(v: number) => [`${v}%`]} />
+                                <Tooltip contentStyle={{ borderRadius: "8px", border: "1px solid #e2e8f0", fontSize: "13px" }} formatter={(v: any) => [`${v}%`]} />
                             </PieChart>
                         </ResponsiveContainer>
                         <div className="flex flex-wrap gap-x-4 gap-y-1 mt-2 justify-center">
@@ -350,7 +350,7 @@ function StaffTab() {
                             <CartesianGrid strokeDasharray="3 3" stroke="#e2e8f0" />
                             <XAxis dataKey="month" tick={{ fontSize: 12 }} stroke="#94a3b8" />
                             <YAxis tick={{ fontSize: 12 }} stroke="#94a3b8" domain={[60, 100]} />
-                            <Tooltip contentStyle={{ borderRadius: "8px", border: "1px solid #e2e8f0", fontSize: "13px" }} formatter={(v: number) => [`${v}%`]} />
+                            <Tooltip contentStyle={{ borderRadius: "8px", border: "1px solid #e2e8f0", fontSize: "13px" }} formatter={(v: any) => [`${v}%`]} />
                             <Legend wrapperStyle={{ fontSize: "12px" }} />
                             <Line type="monotone" dataKey="doctors" stroke="#6366f1" strokeWidth={2.5} dot={{ r: 4 }} name="Doctors" />
                             <Line type="monotone" dataKey="nurses" stroke="#10b981" strokeWidth={2.5} dot={{ r: 4 }} name="Nurses" />

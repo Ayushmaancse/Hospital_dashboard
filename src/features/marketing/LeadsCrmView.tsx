@@ -1,6 +1,6 @@
-import { useState, useEffect } from "react";
+import { useState } from "react";
 import {
-    Phone, Mail, Target, ArrowRight, UserPlus, FileText,
+    Phone, Target, ArrowRight, UserPlus, FileText,
     MessageCircle, Calendar, ShieldCheck, Search
 } from "lucide-react";
 import { Button } from "../../components/ui";

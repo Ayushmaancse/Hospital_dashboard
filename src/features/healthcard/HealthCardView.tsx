@@ -1,6 +1,6 @@
 import { useState } from "react";
 import {
-    CreditCard, Phone, Calendar, Pill, Stethoscope, Send,
+    CreditCard, Calendar, Pill, Stethoscope, Send,
     Clock, Search, Download, Heart, Activity, User
 } from "lucide-react";
 import { Button } from "../../components/ui";

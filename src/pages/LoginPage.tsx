@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { Activity, LogIn, Eye, EyeOff, AlertCircle } from "lucide-react";
-import { useAuth, DEMO_USERS, type Role } from "../context/AuthContext";
+import { useAuth, DEMO_USERS } from "../context/AuthContext";
 
 export function LoginPage() {
     const { login } = useAuth();
